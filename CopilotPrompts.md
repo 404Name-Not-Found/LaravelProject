@@ -327,6 +327,24 @@ This file records every AI prompt used in this project, as required by the cours
 - tests/Feature/PeopleTest.php
 - CopilotPrompts.md
 
+## Prompt 16 – Containerize application with Docker and Docker Compose for AWS EC2
+**Date:** 2026-12-03
+**AI Tool:** Antigravity (Gemini 4 Neon)
+
+**Prompt:**
+> Containarize this application in a docker container for deployment on an aws server. Ask clarifying questions if something needs to be specified.
+
+**Summary:** Created a multi-stage production `Dockerfile` (Composer, Node/Vite Tailwind CSS v4 build, and PHP 8.4 + Apache), Apache VirtualHost config, container entrypoint script, `.dockerignore`, `docker-compose.yml` pairing the Laravel/Apache container with a persistent MySQL 8.4 container (auto-importing `Project_Schema.sql` and `Project_Data.sql`), and a production `.env.docker.example` template for AWS EC2 deployment.
+
+**Changed Files:**
+- Dockerfile
+- .dockerignore
+- docker/apache/000-default.conf
+- docker/entrypoint.sh
+- docker-compose.yml
+- .env.docker.example
+- CopilotPrompts.md
+
 
 
 
